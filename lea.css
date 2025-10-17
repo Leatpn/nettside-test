@@ -1,0 +1,1243 @@
+body {
+  background-image: url('back.png');
+  background-repeat: repeat;
+  background-size: cover;
+}
+
+.hoved {
+  position: sticky;
+}
+
+a {
+  color: #77b6d4;
+  text-decoration-color: none;
+  text-decoration: none;
+}
+
+a:visited {
+  color: #1c3920;
+}
+
+a:hover {
+  color: #3061a4;
+  text-decoration-color: #d9d992;
+}
+
+a:active {
+  text-decoration: none;
+}
+
+a:focus {
+  color: #ab81df;
+  text-decoration-color: #cccccc;
+}
+
+.posisjon {
+  position: sticky;
+  align-items: center;
+  display: flex;
+  background-color: rgba(165, 42, 42, 0.745);
+  width: 100% auto;
+  height: 150px;
+  top: 10px;
+  left: 10px;
+  padding: 5px;
+}
+
+.posisjon a {
+  font-family: 'DM Sans';
+  font-size: 35px;
+  margin: auto;
+  padding: 30px;
+  color: aliceblue;
+}
+
+.posisjonlogo a:hover {
+  text-decoration-color: none;
+  text-decoration: none;
+}
+
+.posisjon a:hover {
+  color: rgb(0, 0, 0);
+  border: 2px solid;
+  background-color: aliceblue;
+}
+
+.frame {
+  background-color: rgb(250, 235, 215);
+  border: 5px solid #000000;
+  width: 80% auto;
+  height: 923px;
+}
+
+.frame a {
+  text-decoration: underline rgb(74, 69, 69);
+}
+
+.grid {
+  display: grid;
+  align-items: center;
+  text-align: right;
+  font-size: larger;
+  font-family: 'Unbounded';
+
+  grid-template-areas:
+    "v v h h";
+}
+
+.innholdhoyre {
+  display: grid;
+  height: 500px;
+  text-align: center;
+  grid-template-columns: repeat(1, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  justify-items: center;
+  align-items: left;
+}
+
+.innholdvenstre {
+  display: grid;
+  text-align: center;
+  height: 500px;
+  grid-template-columns: repeat(1, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 50px;
+  justify-items: center;
+  align-items: left;
+}
+
+.hoyre {
+  grid-area: h;
+}
+
+.midt {
+  grid-area: m;
+}
+
+.venstre {
+  grid-area: v;
+}
+
+.tekst {
+  padding: 30px;
+  font-size: larger;
+}
+
+.grid2 {
+  display: grid;
+  background-color: rgba(222, 184, 135, 0.785);
+  border: 4px solid #000000;
+  font-size: larger;
+  padding: 20px;
+  font-family: 'Unbounded';
+  height: 1200px;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(7, 1fr);
+  gap: 50px;
+
+  grid-template-areas:
+    "v v v h h h"
+    "v v v h h h"
+    "v v v h h h"
+    "v v v h h h"
+    "v v v h h h"
+    "v v v h h h"
+    "v v v h h h";
+}
+
+
+.grid3 {
+  display: grid;
+  align-items: center;
+  text-align: left;
+  font-size: larger;
+  font-family: 'Unbounded';
+  border: 2px solid #000000;
+
+  grid-template-areas:
+    "v v h h";
+}
+
+.frame1 {
+  background-color: rgb(182, 169, 143);
+  width: 80% auto;
+  height: 495px;
+  border: 2px solid #000000;
+}
+
+.grid4 {
+  display: grid;
+  align-items: center;
+  text-align: left;
+  font-size: larger;
+  font-family: 'Unbounded';
+  border: 5px solid #000000;
+
+  grid-template-areas:
+    "v v h h";
+}
+
+.frame2 {
+  background-color: rgb(165, 123, 68);
+  width: 80% auto;
+  height: 955px;
+  border: 10px rgb(0, 0, 0);
+}
+
+.grid7 {
+  display: grid;
+  align-items: center;
+  text-align: left;
+  font-size: larger;
+  font-family: 'Unbounded';
+  border: 2px solid #000000;
+
+  grid-template-areas:
+    "v v h h";
+}
+
+.frame3 {
+  background-color: rgb(182, 169, 143);
+  width: 80% auto;
+  height: 800px;
+  border: 2px solid #000000;
+}
+
+.grid8 {
+  display: grid;
+  align-items: center;
+  text-align: left;
+  font-size: larger;
+  font-family: 'Unbounded';
+  border: 2px solid #000000;
+
+  grid-template-areas:
+    "v v h h";
+}
+
+.frame4 {
+  background-color: rgb(216, 212, 202);
+  width: 80% auto;
+  height: 1000px;
+  border: 2px solid #000000;
+}
+
+.grid9 {
+  display: grid;
+  align-items: center;
+  text-align: left;
+  font-size: larger;
+  font-family: 'Unbounded';
+  border: 2px solid #000000;
+
+  grid-template-areas:
+    "v v h h";
+}
+
+.frame7 {
+  background-color: rgb(216, 184, 145);
+  width: 80% auto;
+  height: 700px;
+  border: 2px solid #000000;
+}
+
+.grid5 {
+  display: grid;
+  align-items: center;
+  text-align: left;
+  font-size: larger;
+  font-family: 'Unbounded';
+  border: 2px solid #000000;
+
+  grid-template-areas:
+    "v . m . h";
+}
+
+.frame5 {
+  background-color: rgb(165, 123, 68);
+  width: 80% auto;
+  border: 10px rgb(0, 0, 0);
+}
+
+.yuuh {
+  background-color: rgb(115, 107, 133);
+  border: 3px solid #000000;
+  width: 1360px;
+  display: grid;
+  margin: 3px;
+  padding: 20px;
+  text-align: left;
+  font-family: 'Unbounded';
+}
+
+.ye {
+  background-image: url(backkk.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 1400px;
+  padding: 40px;
+  width: auto;
+  font-size: larger;
+  font-family: 'Unbounded';
+
+}
+
+.ye h1 {
+  font-family: 'Unbounded';
+}
+
+.yuuh h2 {
+  color: #000000;
+}
+
+
+.nettsider {
+  margin-top: 0%;
+  margin-bottom: 0%;
+  background-color: #625d5d;
+  margin-bottom: auto;
+  text-align: center;
+  padding: 20px;
+}
+
+.nettsider a {
+  color: black;
+}
+
+.nettsider a:hover {
+  color: #1c7766;
+}
+
+table {
+  padding: 20px;
+  width: auto;
+}
+
+thead>tr {
+  background-color: #a0afc400;
+}
+
+th,
+td {
+  width: 500px;
+}
+
+tbody img {
+  padding: 10px;
+}
+
+thead,
+h1 {
+  font-family: 'Bebas Neue';
+}
+
+tbody {
+  font-family: 'Sora';
+}
+
+ul {
+  list-style-type: circle;
+  border: 3px solid #000000;
+  width: 1330px;
+
+  display: grid;
+
+  grid-template-areas:
+    "v . m . h";
+}
+
+ol {
+  list-style-type: decimal;
+  border: 3px solid #000000;
+  width: 1330px;
+
+  display: grid;
+
+  grid-template-areas:
+    "v . m . h";
+
+  /*gjør om lista til i-er*/
+}
+
+/* list-style-type:lower-alpha; gjør lista til abc*/
+/* list-style-type:upper-alpha; gjør om småe bokstaver til store*/
+/* list-style-type:decimal; gjør om lista til tall*/
+
+.YUH {
+  width: 1400px;
+  padding: 40px;
+  width: auto;
+}
+
+ul li {
+  list-style-position: inside;
+  margin: 3px;
+  padding: 5px;
+  text-align: left;
+}
+
+ol li {
+  list-style-position: inside;
+  margin: 3px;
+  padding: 5px;
+  text-align: left;
+}
+
+.frame5 img {
+  margin-left: 30px;
+  margin-right: 30px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.venstre:hover a img {
+  width: 73%;
+  height: 73%;
+}
+
+.midt:hover a img {
+  width: 73%;
+  height: 73%;
+}
+
+.hoyre:hover a img {
+  width: 73%;
+  height: 73%;
+}
+
+.frame6 {
+  border: 5px solid #000000;
+  width: 100% auto;
+  height: 1000px;
+}
+
+.grid6 {
+  display: grid;
+  align-items: left;
+  text-align: right;
+  font-size: larger;
+  font-family: 'Unbounded';
+
+  grid-template-areas:
+    "v v h h";
+}
+
+h2 {
+  color: aliceblue;
+  align-items: left;
+  text-align: left;
+}
+
+.boks a {
+  color: aliceblue;
+}
+
+.boks a:hover {
+  color: rgb(0, 0, 0);
+  border: 2px solid;
+  background-color: aliceblue;
+}
+
+.boks {
+  border: 3px solid aliceblue;
+  padding: 5px;
+  width: 122px;
+  height: 30px;
+  text-align: right;
+  font-size: larger;
+  font-family: 'Unbounded';
+
+  display: grid;
+  grid-template-areas:
+    "v v h h";
+}
+
+#boks a {
+  color: rgb(0, 0, 0);
+}
+
+#boks a:hover {
+  color: rgb(255, 255, 255);
+  border: 2px solid;
+  background-color: rgb(107, 175, 235);
+}
+
+#boks {
+  border: 3px solid rgb(0, 0, 0);
+  padding: 5px;
+  width: 122px;
+  height: 30px;
+  text-align: right;
+  font-size: larger;
+  font-family: 'Unbounded';
+
+  display: grid;
+  grid-template-areas:
+    "v v h h";
+}
+
+@media only screen and (max-width: 1200px) {
+
+  ul {
+    width: 950px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+
+    grid-template-areas:
+      "v m h";
+  }
+
+  .grid5 {
+    font-size: medium;
+  }
+
+  ol {
+    width: 950px;
+    display: grid;
+
+    grid-template-areas:
+      "v m h";
+  }
+
+  .frame5 img {
+    margin-left: 0px;
+    margin-right: 0px;
+  }
+
+  .yuuh {
+    width: 1000px;
+  }
+
+}
+
+@media only screen and (max-width: 1000px) {
+  .frame {
+    height: 739px;
+  }
+
+  .frame img {
+    width: 600px;
+    height: 739px;
+  }
+
+  .tekst {
+    font-size: medium;
+  }
+
+  .posisjon a {
+    font-size: 20px;
+  }
+
+  .grid2 {
+    font-size: small;
+    height: 800px;
+  }
+
+  .grid2 img {
+    width: 300px;
+    height: 321px;
+  }
+
+  .frame1 {
+    height: 495px;
+  }
+
+  .frame2 {
+    height: 955px;
+  }
+
+  ul {
+    width: 750px;
+    gap: 80px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+
+    grid-template-areas:
+      "v m ."
+      "h . .";
+
+  }
+
+  .grid5 {
+    font-size: medium;
+  }
+
+  ol {
+    width: 750px;
+    gap: 80px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+
+    grid-template-areas:
+      "v m ."
+      "h . .";
+
+  }
+
+  ul li {
+    list-style-position: inside;
+    margin: 0px;
+    text-align: left;
+  }
+
+  ol li {
+    list-style-position: inside;
+    margin: 0px;
+    text-align: left;
+  }
+
+  .frame5 img {
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+
+  .frame6 {
+    width: 90%;
+    height: 900px;
+  }
+
+  .grid6 {
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+
+    grid-template-areas:
+      "v v h h";
+  }
+
+  .grid6 img {
+    width: 900px;
+    height: 900px;
+  }
+
+  .frame6 h2 {
+    color: #000000;
+  }
+
+  .yuuh {
+    width: 800px;
+  }
+}
+
+@media only screen and (max-width: 850px) {
+  .frame {
+    height: 616px;
+  }
+
+  .frame img {
+    width: 500px;
+    height: 616px;
+  }
+
+  .tekst {
+    font-size: medium;
+  }
+
+  .posisjon a {
+    font-size: 20px;
+  }
+
+  .grid2 {
+    height: 700px;
+  }
+
+  .grid2 img {
+    width: 250px;
+    height: 268px;
+  }
+
+  .grid3 {
+    font-size: larger;
+  }
+
+  .grid3 img {
+    width: 500px;
+    height: 329px;
+  }
+
+  .frame1 {
+    height: 340px;
+  }
+
+  .grid4 {
+    font-size: larger;
+  }
+
+  .grid4 img {
+    width: 400px;
+    height: 540px;
+  }
+
+  .frame2 {
+    height: 545px;
+  }
+
+  .grid7 {
+    font-size: larger;
+  }
+
+  .grid7 img {
+    width: 500px;
+    height: 279px;
+  }
+
+  .frame3 {
+    height: 700px;
+  }
+
+  .grid8 {
+    font-size: larger;
+  }
+
+  .grid8 img {
+    width: 500px;
+    height: 249px;
+  }
+
+  .frame4 {
+    height: 700px;
+  }
+
+
+  .grid9 {
+    font-size: larger;
+  }
+
+  .grid9 img {
+    width: 500px;
+    height: 333px;
+  }
+
+  .frame7 {
+    height: 700px;
+  }
+
+  ul {
+    width: 680px;
+    gap: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+
+    grid-template-areas:
+      "v m ."
+      "h . .";
+
+  }
+
+  .grid5 {
+    font-size: medium;
+  }
+
+  ol {
+    gap: 20px;
+    width: 680px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+
+    grid-template-areas:
+      "v m ."
+      "h . .";
+
+  }
+
+  .frame6 {
+    height: 800px;
+  }
+
+  .grid6 img {
+    width: 800px;
+    height: 800px;
+  }
+
+  .frame6 h2 {
+    color: #000000;
+  }
+
+  .yuuh {
+    width: 700px;
+  }
+
+}
+
+
+
+@media only screen and (max-width: 650px) {
+  .frame {
+    height: 468px;
+  }
+
+  .frame img {
+    width: 380px;
+    height: 468px;
+  }
+
+  .grid {
+    font-size: small;
+  }
+
+  .tekst {
+    font-size: smaller;
+  }
+
+  .posisjon a {
+    font-size: 13px;
+  }
+
+  .grid2 img {
+    width: 250px;
+    height: 268px;
+  }
+
+  .grid2 {
+  font-size: 10px;
+  }
+
+  .grid3 {
+    text-align: left;
+    font-size: 13px;
+  }
+
+  .grid3 img {
+    width: 350px;
+    height: 230px;
+  }
+
+  .frame1 {
+    height: 233px;
+  }
+
+  .grid4 {
+    text-align: left;
+    font-size: small;
+  }
+
+  .grid4 img {
+    width: 300px;
+    height: 405px;
+  }
+
+  .frame2 {
+    background-color: rgb(165, 123, 68);
+    width: 80% auto;
+    height: 410px;
+    border: 10px rgb(0, 0, 0);
+  }
+
+  .grid7 {
+    text-align: left;
+    font-size: medium;
+  }
+
+  .grid7 img {
+    width: 300px;
+    height: 167px;
+  }
+
+  .frame3 {
+    height: 500px;
+    border: 2px solid #000000;
+  }
+
+  .grid8 {
+    text-align: left;
+    font-size: medium;
+  }
+
+  .grid8 img {
+    width: 300px;
+    height: 149px;
+  }
+
+  .frame4 {
+    background-color: rgb(216, 212, 202);
+    width: 80% auto;
+    height: 500px;
+    border: 2px solid #000000;
+  }
+
+
+  .grid9 {
+    text-align: left;
+    font-size: medium;
+  }
+
+  .grid9 img {
+    width: 300px;
+    height: 200px;
+  }
+
+  .frame7 {
+    height: 500px;
+  }
+
+  ul {
+    width: 480px;
+    justify-items: center;
+
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+
+    grid-template-areas:
+      "v"
+      "m"
+      "h";
+
+  }
+
+  ol {
+    width: 480px;
+    justify-items: center;
+
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+
+    grid-template-areas:
+      "v"
+      "m"
+      "h";
+  }
+
+  ul li {
+    text-align: center;
+  }
+
+  ol li {
+    text-align: center;
+  }
+
+  .frame5 img {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+
+  .venstre:hover a img {
+    width: 80%;
+    height: 90%;
+  }
+
+  .midt:hover a img {
+    width: 80%;
+    height: 90%;
+  }
+
+  .hoyre:hover a img {
+    width: 80%;
+    height: 90%;
+  }
+
+  .frame6 {
+    width: 90%;
+    height: 600px;
+  }
+
+  .grid6 {
+    font-size: medium;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+
+    grid-template-areas:
+      "v v h h";
+  }
+
+  .grid6 img {
+    width: 600px;
+    height: 600px;
+  }
+
+  .yuuh {
+    width: 500px;
+  }
+}
+
+
+@media only screen and (max-width: 450px) {
+  .frame {
+    height: 600px;
+  }
+
+  .frame img {
+    width: 370px;
+    height: 456px;
+  }
+
+  .grid {
+    font-size: 10px;
+    display: grid;
+    text-align: left;
+    justify-items: left;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(0, 1fr);
+
+    grid-template-areas: 
+    "v"
+    "h";
+  }
+
+  .tekst {
+    width: 200px;
+    padding: 30px;
+    padding: 0%;
+    margin: 0%;
+  }
+
+  .posisjon a {
+    font-size: 10px;
+    padding: 5px;
+    margin: 5px;
+  }
+
+  .grid2 img {
+    width: 150px;
+    height: 168px;
+  }
+
+  .grid2 {
+  font-size: 8px;
+  padding:0%;
+  margin:0%;
+  height: 600px;
+  }
+
+  .grid3 {
+    font-size: 13px;
+    display: grid;
+    text-align: left;
+    justify-items: left;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(0, 1fr);
+
+    grid-template-areas: 
+    "v"
+    "h";
+  }
+
+  .grid3 img {
+    width: 370px;
+    height: 243px;
+  }
+
+  .frame1 {
+    height: 400px;
+  }
+
+  .grid4 {
+    text-align: left;
+    font-size: small;
+    display: grid;
+    text-align: left;
+    justify-items: left;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(0, 1fr);
+
+    grid-template-areas: 
+    "h"
+    "v";
+  }
+
+  .grid4 img {
+    width: 370px;
+    height: 499px;
+  }
+
+  .frame2 {
+    background-color: rgb(165, 123, 68);
+    width: 80% auto;
+    height: 780px;
+    border: 10px rgb(0, 0, 0);
+  }
+
+  .grid7 {
+    padding: 15px;
+    font-size: medium;
+    display: grid;
+    text-align: left;
+    justify-items: left;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(0, 1fr);
+
+    grid-template-areas: 
+    "h"
+    "v";
+  }
+
+  .grid7 img {
+    width: 300px;
+    height: 167px;
+    
+  }
+
+  .frame3 {
+    height: 700px;
+    border: 2px solid #000000;
+  }
+
+  .grid8 {
+    padding: 15px;
+    font-size: medium;
+    display: grid;
+    text-align: left;
+    justify-items: left;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(0, 1fr);
+
+    grid-template-areas: 
+    "h"
+    "v";
+  }
+
+  .grid8 img {
+    width: 300px;
+    height: 149px;
+  }
+
+  .frame4 {
+    background-color: rgb(216, 212, 202);
+    width: 80% auto;
+    height: 500px;
+    border: 2px solid #000000;
+  }
+
+
+  .grid9 {
+    padding: 15px;
+    font-size: medium;
+    display: grid;
+    text-align: left;
+    justify-items: left;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(0, 1fr);
+
+    grid-template-areas: 
+    "h"
+    "v";
+  }
+
+  .grid9 img {
+    width: 300px;
+    height: 200px;
+  }
+
+  .frame7 {
+    height: 500px;
+  }
+
+  ul {
+    width: 250px;
+    justify-items: left;
+
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+
+    grid-template-areas:
+      "v"
+      "m"
+      "h";
+
+  }
+
+  ol {
+    width: 250px;
+    justify-items: left;
+
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+
+    grid-template-areas:
+      "v"
+      "m"
+      "h";
+  }
+
+  ul li {
+    text-align: left;
+  }
+
+  ul img {
+    width: 220px;
+    height: 250px;
+  }
+
+  ol li {
+    text-align: left;
+  }
+
+  ol img {
+    width: 200px;
+    height: 250px;
+  }
+
+  .frame5 img {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+
+
+  .venstre:hover a img {
+    width: 80%;
+    height: 90%;
+  }
+
+  .midt:hover a img {
+    width: 80%;
+    height: 90%;
+  }
+
+  .hoyre:hover a img {
+    width: 80%;
+    height: 90%;
+  }
+
+  .frame6 {
+    width: 90%;
+    height: 380px;
+  }
+
+  .grid6 {
+    font-size: medium;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+
+    grid-template-areas:
+      "v v h h";
+  }
+
+  .grid6 img {
+    width: 380px;
+    height: 380px;
+  }
+
+  .ye h1 {
+  font-size: medium;
+  }
+
+  .yuuh {
+    width: 270px;
+    font-size: 10px;
+  }
+
+  .nettsider h1 {
+    font-size: medium;
+  }
+
+  .nettsider img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .nettsider td {
+    font-size: 15px;
+  }
+}
